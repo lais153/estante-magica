@@ -1,0 +1,9 @@
+.footer {
+  background-color: var(--cor-superficie);
+  border-top: 1px solid var(--cor-borda);
+  text-align: center;
+  padding: 1.25rem 1rem;
+  color: var(--cor-texto-suave);
+  font-size: 0.9rem;
+  margin-top: auto;
+}

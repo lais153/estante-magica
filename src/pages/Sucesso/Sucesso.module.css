@@ -1,0 +1,29 @@
+.box {
+  max-width: 520px;
+  margin: 2rem auto;
+  background-color: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.titulo {
+  color: var(--cor-sucesso);
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.texto {
+  margin-bottom: 1.5rem;
+  color: var(--cor-texto);
+}
+
+.botao {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--cor-primaria);
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 600;
+}

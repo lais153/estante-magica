@@ -1,0 +1,117 @@
+.wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.voltar {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  color: var(--cor-primaria);
+  font-weight: 600;
+}
+
+.detalheCard {
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .detalheCard {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.capa {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 10px;
+  object-fit: cover;
+  align-self: center;
+}
+
+.info {
+  flex: 1;
+}
+
+.categoria {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--cor-primaria-hover);
+  text-transform: uppercase;
+}
+
+.titulo {
+  font-size: 1.8rem;
+  margin: 0.25rem 0;
+}
+
+.autor {
+  color: var(--cor-texto-suave);
+  margin-bottom: 1rem;
+}
+
+.preco {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--cor-primaria);
+  margin-bottom: 1rem;
+}
+
+.resumo {
+  line-height: 1.65;
+  margin-bottom: 1.25rem;
+}
+
+.estoqueRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  font-weight: 600;
+}
+
+.seloEsgotado {
+  background-color: var(--cor-erro);
+  color: #ffffff;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.botaoAdicionar {
+  padding: 0.8rem 1.5rem;
+  background-color: var(--cor-primaria);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.botaoAdicionar:disabled {
+  background-color: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+.mensagem,
+.avisoBox {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.linkVoltar {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background-color: var(--cor-primaria);
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 600;
+}

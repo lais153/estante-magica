@@ -1,0 +1,36 @@
+.box {
+  max-width: 520px;
+  margin: 2rem auto;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.titulo {
+  color: var(--cor-erro);
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.mensagemExata {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--cor-erro);
+  margin-bottom: 0.75rem;
+}
+
+.descricao {
+  margin-bottom: 1.5rem;
+  color: var(--cor-texto);
+}
+
+.botao {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--cor-erro);
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 600;
+}

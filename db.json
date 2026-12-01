@@ -1,0 +1,124 @@
+{
+  "livros": [
+    {
+      "id": "1",
+      "titulo": "Duna",
+      "autor": "Frank Herbert",
+      "resumo": "Em um planeta desértico onde a água vale mais que ouro, o jovem Paul Atreides enfrenta intrigas políticas e profecias ancestrais.",
+      "preco": 79.9,
+      "categoria": "Ficção Científica",
+      "capa": "/capas/livro-1.svg",
+      "estoque": 6
+    },
+    {
+      "id": "2",
+      "titulo": "Código Limpo",
+      "autor": "Robert C. Martin",
+      "resumo": "Um guia prático sobre habilidades ágeis e boas práticas para escrever códigos legíveis, sustentáveis e fáceis de manter.",
+      "preco": 94.5,
+      "categoria": "Tecnologia",
+      "capa": "/capas/livro-2.svg",
+      "estoque": 4
+    },
+    {
+      "id": "3",
+      "titulo": "Hábitos Atômicos",
+      "autor": "James Clear",
+      "resumo": "Descubra como pequenas mudanças diárias geram resultados extraordinários na rotina, produtividade e saúde mental.",
+      "preco": 54.9,
+      "categoria": "Desenvolvimento Pessoal",
+      "capa": "/capas/livro-3.svg",
+      "estoque": 0
+    },
+    {
+      "id": "4",
+      "titulo": "A Paciente Silenciosa",
+      "autor": "Alex Michaelides",
+      "resumo": "Após cometer um crime chocante, uma pintora famosa nunca mais diz uma palavra, deixando um terapeuta obcecado por descobrir a verdade.",
+      "preco": 49.9,
+      "categoria": "Suspense",
+      "capa": "/capas/livro-4.svg",
+      "estoque": 8
+    },
+    {
+      "id": "5",
+      "titulo": "O Problema dos Três Corpos",
+      "autor": "Cixin Liu",
+      "resumo": "Um projeto militar secreto envia sinais ao espaço e estabelece contato com uma civilização alienígena à beira da extinção.",
+      "preco": 68,
+      "categoria": "Ficção Científica",
+      "capa": "/capas/livro-5.svg",
+      "estoque": 5
+    },
+    {
+      "id": "6",
+      "titulo": "O Programador Pragmático",
+      "autor": "Andrew Hunt",
+      "resumo": "Lições essenciais sobre arquitetura, testes, automação e responsabilidade profissional para desenvolvedores modernos.",
+      "preco": 112,
+      "categoria": "Tecnologia",
+      "capa": "/capas/livro-6.svg",
+      "estoque": 3
+    },
+    {
+      "id": "7",
+      "titulo": "Essencialismo",
+      "autor": "Greg McKeown",
+      "resumo": "Aprenda a eliminar o que não importa para focar sua energia apenas nas tarefas que realmente trazem impacto.",
+      "preco": 46.9,
+      "categoria": "Desenvolvimento Pessoal",
+      "capa": "/capas/livro-7.svg",
+      "estoque": 10
+    },
+    {
+      "id": "8",
+      "titulo": "Garota Exemplar",
+      "autor": "Gillian Flynn",
+      "resumo": "No quinto aniversário de casamento, Amy desaparece misteriosamente e todas as pistas apontam para seu marido.",
+      "preco": 52,
+      "categoria": "Suspense",
+      "capa": "/capas/livro-8.svg",
+      "estoque": 0
+    },
+    {
+      "id": "9",
+      "titulo": "Neuromancer",
+      "autor": "William Gibson",
+      "resumo": "O clássico cyberpunk que definiu a ficção científica moderna com hackers, inteligência artificial e realidade virtual.",
+      "preco": 59.9,
+      "categoria": "Ficção Científica",
+      "capa": "/capas/livro-9.svg",
+      "estoque": 7
+    },
+    {
+      "id": "10",
+      "titulo": "Entendendo Algoritmos",
+      "autor": "Aditya Y. Bhargava",
+      "resumo": "Um guia ilustrado e descomplicado para compreender estruturas de dados, busca binária, grafos e programação dinâmica.",
+      "preco": 74,
+      "categoria": "Tecnologia",
+      "capa": "/capas/livro-10.svg",
+      "estoque": 9
+    },
+    {
+      "id": "11",
+      "titulo": "Mindset: A Nova Psicologia do Sucesso",
+      "autor": "Carol S. Dweck",
+      "resumo": "Como a mentalidade de crescimento transforma a maneira como encaramos desafios nos estudos, carreira e relacionamentos.",
+      "preco": 57.5,
+      "categoria": "Desenvolvimento Pessoal",
+      "capa": "/capas/livro-11.svg",
+      "estoque": 4
+    },
+    {
+      "id": "12",
+      "titulo": "O Homem de Giz",
+      "autor": "C.J. Tudor",
+      "resumo": "Desenhos de giz na calçada guiavam um grupo de amigos na infância até levarem a uma descoberta macabra trinta anos depois.",
+      "preco": 44.9,
+      "categoria": "Suspense",
+      "capa": "/capas/livro-12.svg",
+      "estoque": 2
+    }
+  ]
+}
